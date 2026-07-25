@@ -10,13 +10,29 @@ A free, private, production-ready PDF toolkit that runs **entirely in your brows
 
 ## ✨ Features
 
-- **20 PDF tools**: Merge, Split, Compress, Rotate, Delete Pages, Extract Pages, Rearrange Pages, Add Watermark, Add Page Numbers, Protect PDF, Unlock PDF, JPG→PDF, PNG→PDF, PDF→JPG, PDF Reader, PDF Info Viewer, Crop, Resize, Organize, Preview.
-- **100% client-side.** Every operation happens in your browser using [pdf-lib](https://pdf-lib.js.org/) and [PDF.js](https://mozilla.github.io/pdf.js/) — files are never uploaded anywhere.
+- **37 PDF tools** across Organize, Optimize, Convert, Edit, Security, and View categories — see the full list below.
+- **100% client-side.** Every operation happens in your browser using [pdf-lib](https://pdf-lib.js.org/), [PDF.js](https://mozilla.github.io/pdf.js/), and a handful of other well-established open-source libraries — files are never uploaded anywhere.
 - **Real password protection.** Protect PDF implements the actual PDF Standard Security Handler (RC4-40, Revision 2) from scratch in JavaScript — verified to open correctly in third-party readers (Adobe Acrobat, qpdf, pikepdf, etc.), not a fake/simulated lock.
+- **Real in-browser OCR** (Tesseract.js) that produces a genuinely searchable PDF — an image layer plus an invisible, selectable text layer, the same technique commercial scanners use.
+- **Real redaction.** Redact PDF rasterizes the affected page before blacking it out, so the underlying text is actually gone — not just visually covered while still copy-pasteable.
 - **Light & dark mode**, glassmorphism UI, sticky nav with a mega menu, animated hero, drag-and-drop everywhere.
 - **Installable PWA** with offline support via a service worker.
 - **SEO-ready**: Open Graph tags, Twitter Cards, JSON-LD structured data, sitemap.xml, robots.txt.
-- **Full page set**: About, Contact, Pricing, Blog (with real articles), Privacy Policy, Terms of Service, Cookie Policy, custom 404.
+- **Full page set**: About, Contact (Formspree-connected), Pricing (with Pro checkout link), Blog (with real articles), Privacy Policy, Terms of Service, Cookie Policy, custom 404.
+
+### The full tool list
+
+| Organize | Optimize | Convert to PDF | Convert from PDF | Edit | Security | View |
+|---|---|---|---|---|---|---|
+| Merge PDF | Compress PDF | JPG to PDF | PDF to JPG | Rotate PDF | Protect PDF | PDF Reader |
+| Split PDF | Repair PDF | PNG to PDF | PDF to Word | Add Watermark | Unlock PDF | Preview PDF |
+| Delete Pages | OCR PDF | Word to PDF | PDF to Excel | Page Numbers | Sign PDF | PDF Info Viewer |
+| Extract Pages | | Excel to PDF | PDF to PowerPoint | Crop PDF | Redact PDF | |
+| Rearrange Pages | | PowerPoint to PDF | PDF to PDF/A | Resize Pages | Compare PDF | |
+| Organize PDF | | HTML to PDF | PDF to Markdown | Edit PDF | | |
+| Scan to PDF | | | | PDF Forms | | |
+
+**Not included — and why:** iLovePDF's menu also lists an **AI Summarizer** and **Translate PDF**. Both fundamentally require either a paid third-party AI API (OpenAI, Google Translate API, DeepL, etc.) or a backend server to call one safely — neither fits a "no backend, no paid APIs" static site, and there's no way to fake either honestly. If you want these later, the only real path is adding a backend that holds an API key server-side; that's a genuinely different architecture from the rest of this project.
 
 ---
 
@@ -56,14 +72,20 @@ A free, private, production-ready PDF toolkit that runs **entirely in your brows
 | Library | Purpose |
 |---|---|
 | [Tailwind CSS](https://tailwindcss.com/) (CDN build) | Utility-first styling |
-| [pdf-lib](https://pdf-lib.js.org/) | Creating/editing PDF documents (merge, split, rotate, watermark, etc.) |
-| [PDF.js](https://mozilla.github.io/pdf.js/) | Rendering PDF pages to canvas (thumbnails, reader, preview, PDF→JPG, unlock) |
+| [pdf-lib](https://pdf-lib.js.org/) | Creating/editing PDF documents (merge, split, rotate, watermark, forms, signing, etc.) |
+| [PDF.js](https://mozilla.github.io/pdf.js/) | Rendering PDF pages to canvas (thumbnails, reader, preview, PDF→JPG/PPT, OCR, redact, unlock) |
 | [SortableJS](https://sortablejs.github.io/Sortable/) | Drag-and-drop page/file reordering |
-| [JSZip](https://stuk.github.io/jszip/) | Bundling multi-file outputs (Split, PDF→JPG) into a ZIP |
+| [JSZip](https://stuk.github.io/jszip/) | Bundling multi-file outputs into ZIPs, and hand-assembling real .docx/.xlsx files and reading .pptx files |
+| [mammoth.js](https://github.com/mwilliamson/mammoth.js) | Reading .docx content for Word → PDF |
+| [SheetJS (xlsx)](https://sheetjs.com/) | Reading spreadsheets for Excel → PDF |
+| [pptxgenjs](https://gitbrent.github.io/PptxGenJS/) | Generating .pptx files for PDF → PowerPoint |
+| [Tesseract.js](https://tesseract.projectnaptha.com/) | In-browser OCR (WebAssembly build of the Tesseract engine) for OCR PDF |
 
 No React, Vue, Angular, Node server, or paid API is used anywhere.
 
-> **CDN versions:** the site currently pins `pdf-lib@1.17.1`, `pdf.js@3.11.174`, `Sortable@1.15.2`, and `jszip@3.10.1` via cdnjs. If a CDN link ever goes stale, update the `<script src="...">` tags in `tools/*.html` (or `partials/header.html`) to a current version — no other code changes are required for minor version bumps.
+> **CDN versions:** pinned to specific versions via cdnjs (see `<script>` tags in each `tools/*.html`). If a CDN link ever goes stale, bump the version number in the URL — no other code changes are required for minor version bumps.
+
+> **Testing note:** every tool was built and tested against the actual library APIs, and most were verified end-to-end in a real headless browser during development (including full round-trips through independent validators like `qpdf`, `pikepdf`, and `python-docx`/`openpyxl` for the generated files). Three tools — **Word to PDF** (mammoth.js), **Excel to PDF** (SheetJS), and **OCR PDF** (Tesseract.js) — depend on CDN libraries that could only be exercised via their documented APIs rather than a full live end-to-end run in the sandbox this project was built in, since those specific CDNs weren't reachable from that environment. The PDF-output half of each (pdf-lib rendering) was independently verified; give these three an extra look after deploying, and open an issue (or just ask) if anything's off.
 
 ---
 
