@@ -142,6 +142,48 @@
     });
   }
 
+  /** Resolves a value that might be a direct object or an indirect PDFRef. */
+  function resolveMaybeRef(context, value) {
+    if (value && typeof value.tag === 'string' && typeof context.lookup === 'function') {
+      try { return context.lookup(value); } catch (e) { return value; }
+    }
+    return value;
+  }
+
+  /** True if `value` (after resolving indirect refs) is the PDFName `/name`, or a
+   *  single-entry PDFArray containing just that PDFName (chained-filter case). */
+  function resolvesToName(context, value, name) {
+    const resolved = resolveMaybeRef(context, value);
+    if (!resolved) return false;
+    if (nameEquals(resolved, name)) return true;
+    if (Array.isArray(resolved.array) && resolved.array.length === 1) {
+      return nameEquals(resolveMaybeRef(context, resolved.array[0]), name);
+    }
+    return false;
+  }
+
+  /**
+   * Reads a JPEG's own SOF marker to find its real number of color
+   * components (1 = grayscale, 3 = YCbCr/RGB, 4 = CMYK). We trust this
+   * over the PDF's /ColorSpace dictionary entry, since that entry is
+   * frequently an indirect reference to an ICC profile array that's
+   * awkward to resolve reliably — the JPEG bytes themselves always know
+   * their own component count.
+   */
+  function getJpegComponentCount(bytes) {
+    for (let i = 2; i < bytes.length - 9;) {
+      if (bytes[i] !== 0xff) { i++; continue; }
+      const marker = bytes[i + 1];
+      // SOF0–SOF3, SOF5–SOF7, SOF9–SOF11, SOF13–SOF15 are "start of frame" markers.
+      const isSOF = (marker >= 0xc0 && marker <= 0xcf) && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc;
+      if (isSOF) return bytes[i + 9];
+      if (marker === 0xd8 || marker === 0x01 || (marker >= 0xd0 && marker <= 0xd7)) { i += 2; continue; }
+      const segmentLength = (bytes[i + 2] << 8) | bytes[i + 3];
+      i += 2 + segmentLength;
+    }
+    return null; // couldn't determine — caller decides how to handle that
+  }
+
   /**
    * Walks every indirect object in the document, finds JPEG image
    * XObjects that are safe to recompress, and replaces each one
@@ -150,26 +192,30 @@
    */
   async function recompressImages(doc, level, onProgress) {
     const { PDFName } = PDFLib;
-    const entries = Array.from(doc.context.enumerateIndirectObjects());
-    const imageEntries = entries.filter(([, obj]) => {
+    const context = doc.context;
+    const entries = Array.from(context.enumerateIndirectObjects());
+    const candidateEntries = entries.filter(([, obj]) => {
       if (!obj || !obj.dict) return false;
       const subtype = obj.dict.get(PDFName.of('Subtype'));
-      if (!nameEquals(subtype, 'Image')) return false;
+      if (!resolvesToName(context, subtype, 'Image')) return false;
       const filter = obj.dict.get(PDFName.of('Filter'));
-      if (!nameEquals(filter, 'DCTDecode')) return false; // JPEG only — see file header
-      if (obj.dict.get(PDFName.of('SMask'))) return false; // has transparency — skip
-      const colorSpace = obj.dict.get(PDFName.of('ColorSpace'));
-      if (colorSpace && !nameEquals(colorSpace, 'DeviceRGB') && !nameEquals(colorSpace, 'DeviceGray')) return false;
+      if (!resolvesToName(context, filter, 'DCTDecode')) return false; // JPEG only
+      if (obj.dict.get(PDFName.of('SMask'))) return false; // has transparency — skip to be safe
       return true;
     });
 
     let processed = 0;
     let bytesSavedTotal = 0;
+    let skippedCmyk = 0;
+    let recompressedCount = 0;
 
-    for (const [ref, obj] of imageEntries) {
+    for (const [ref, obj] of candidateEntries) {
       try {
         const originalBytes = obj.contents; // raw JPEG bytes as stored in the PDF
         if (!originalBytes || originalBytes.length < level.minBytesToTouch) { processed++; continue; }
+
+        const components = getJpegComponentCount(originalBytes);
+        if (components === 4) { skippedCmyk++; processed++; continue; } // CMYK JPEG — skip, unsafe to re-encode via canvas
 
         const canvas = await decodeJpegToCanvas(originalBytes, level.maxDimension);
         const newBytes = await canvasToJpegBytes(canvas, level.quality);
@@ -182,8 +228,9 @@
           // corrupt the document. embedIntoContext() with our existing
           // `ref` writes the real image stream into place synchronously.
           const embedder = await PDFLib.JpegEmbedder.for(newBytes);
-          await embedder.embedIntoContext(doc.context, ref);
+          await embedder.embedIntoContext(context, ref);
           bytesSavedTotal += (originalBytes.length - newBytes.length);
+          recompressedCount++;
         }
         // If the re-encoded image somehow came out larger (rare, for
         // already highly-compressed small images), keep the original.
@@ -193,10 +240,10 @@
         console.warn('Skipped one image during compression:', e.message);
       }
       processed++;
-      if (onProgress) onProgress(processed / Math.max(imageEntries.length, 1));
+      if (onProgress) onProgress(processed / Math.max(candidateEntries.length, 1));
     }
 
-    return { imagesFound: imageEntries.length, bytesSavedTotal };
+    return { imagesFound: candidateEntries.length, bytesSavedTotal, skippedCmyk, recompressedCount };
   }
 
   processBtn.addEventListener('click', async () => {
@@ -213,7 +260,7 @@
       const doc = await PDFLib.PDFDocument.load(originalBytes, { ignoreEncryption: true, updateMetadata: false });
       window.PDFUtils.setProgress(progressFill, 15);
 
-      const { imagesFound } = await recompressImages(doc, level, (frac) => {
+      const { imagesFound, skippedCmyk, recompressedCount } = await recompressImages(doc, level, (frac) => {
         window.PDFUtils.setProgress(progressFill, 15 + Math.round(frac * 65));
       });
 
@@ -239,7 +286,8 @@
         </div>
         <p class="text-xs text-muted mt-3 text-center">
           ${imagesFound > 0
-            ? `Recompressed ${imagesFound} JPEG image${imagesFound === 1 ? '' : 's'} found in this PDF.`
+            ? `Recompressed ${recompressedCount} of ${imagesFound} JPEG image${imagesFound === 1 ? '' : 's'} found in this PDF.` +
+              (skippedCmyk > 0 ? ` ${skippedCmyk} CMYK image${skippedCmyk === 1 ? ' was' : 's were'} left untouched to avoid color corruption.` : '')
             : `No JPEG images were found to recompress — this file's size mostly comes from text, fonts, or a non-JPEG image format, which explains the small reduction.`}
         </p>
       `;
