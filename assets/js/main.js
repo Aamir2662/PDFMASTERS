@@ -67,6 +67,7 @@
         if (yearEl) yearEl.textContent = new Date().getFullYear();
       }
     } catch (err) { console.warn('Footer partial failed to load', err); }
+    window.dispatchEvent(new Event('pdfmaster-partials-loaded'));
   }
 
   function markActiveNav() {
