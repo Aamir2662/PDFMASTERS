@@ -19,6 +19,7 @@ A free, private, production-ready PDF toolkit that runs **entirely in your brows
 - **Installable PWA** with offline support via a service worker.
 - **SEO-ready**: Open Graph tags, Twitter Cards, JSON-LD structured data, sitemap.xml, robots.txt.
 - **Full page set**: About, Contact (Formspree-connected), Pricing (with Pro checkout link), Blog (with real articles), Privacy Policy, Terms of Service, Cookie Policy, custom 404.
+- **7-language interface**: a floating 🌐 button (bottom-left, every page) switches the site's navigation, buttons, homepage, and all 37 tool titles between English, Spanish, French, German, Portuguese, Arabic (with full RTL layout), and Hindi — statically translated, no translation API, choice remembered across visits.
 
 ### The full tool list
 
@@ -56,6 +57,7 @@ A free, private, production-ready PDF toolkit that runs **entirely in your brows
 │   │   ├── main.js            # Theme toggle, partials loader, toasts, dropzone helper, SW registration
 │   │   ├── tools-index.js     # Single source of truth for tool metadata (search, mega menu, homepage grid)
 │   │   ├── pdf-thumbs.js      # Shared PDF.js thumbnail-rendering helper
+│   │   ├── i18n.js            # Static translations + floating language-switcher (7 languages)
 │   │   ├── crypto-pdf.js      # MD5 + RC4 + PDF Standard Security Handler (used by Protect PDF)
 │   │   ├── pdf-encrypt-core.js# Byte-level PDF re-serializer + encryption pass
 │   │   └── tools/*.js         # One file per tool with its actual logic
@@ -86,6 +88,8 @@ No React, Vue, Angular, Node server, or paid API is used anywhere.
 > **CDN versions:** pinned to specific versions via cdnjs (see `<script>` tags in each `tools/*.html`). If a CDN link ever goes stale, bump the version number in the URL — no other code changes are required for minor version bumps.
 
 > **Testing note:** every tool was built and tested against the actual library APIs, and most were verified end-to-end in a real headless browser during development (including full round-trips through independent validators like `qpdf`, `pikepdf`, and `python-docx`/`openpyxl` for the generated files). Three tools — **Word to PDF** (mammoth.js), **Excel to PDF** (SheetJS), and **OCR PDF** (Tesseract.js) — depend on CDN libraries that could only be exercised via their documented APIs rather than a full live end-to-end run in the sandbox this project was built in, since those specific CDNs weren't reachable from that environment. The PDF-output half of each (pdf-lib rendering) was independently verified; give these three an extra look after deploying, and open an issue (or just ask) if anything's off.
+
+> **Language switcher scope:** the nav, footer, homepage, common buttons (Start Over/Reset/Download/etc.), and every tool's page title are fully translated in all 7 languages. Long-form body copy — blog post text, the Privacy/Terms/Cookie policy pages, and each tool's longer description paragraph — stays in English, since translating thousands of words of prose by hand wasn't practical to do with real quality in this pass. Add more translation keys to `assets/js/i18n.js` any time to expand coverage — the `data-i18n="key"` pattern used throughout the HTML is the same one to extend.
 
 ---
 

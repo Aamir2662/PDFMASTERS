@@ -56,7 +56,7 @@
   <div class="flex items-start gap-4 mb-8 animate-fade-up">
     <div class="w-14 h-14 shrink-0 rounded-2xl tool-icon-wrap flex items-center justify-center text-white text-2xl shadow-md">🔓</div>
     <div>
-      <h1 class="text-2xl sm:text-3xl font-extrabold">Unlock PDF</h1>
+      <h1 class="text-2xl sm:text-3xl font-extrabold" data-i18n="tools.unlock">Unlock PDF</h1>
       <p class="text-muted mt-1 max-w-2xl">Remove a password you already know from a protected PDF.</p>
     </div>
   </div>
@@ -73,7 +73,7 @@
   <div id="workspace" class="hidden">
     <div class="card p-5 mb-6 flex items-center justify-between gap-4 flex-wrap animate-fade-up">
       <div id="file-info" class="text-sm text-muted"></div>
-      <button id="reset-btn" class="btn-secondary text-sm font-semibold px-4 py-2">Start Over</button>
+      <button id="reset-btn" class="btn-secondary text-sm font-semibold px-4 py-2" data-i18n="common.startOver">Start Over</button>
     </div>
 
     <div id="tool-options" class="card p-6 mb-6 hidden"></div>
@@ -87,8 +87,8 @@
 
     <div class="flex flex-wrap items-center gap-3">
     <button id="process-btn" class="btn-primary font-semibold px-6 py-3 text-sm">Unlock PDF</button>
-      <a id="download-btn" class="hidden btn-primary font-semibold px-6 py-3 text-sm" download>⬇ Download Result</a>
-      <button id="reset-btn-2" class="btn-secondary font-semibold px-6 py-3 text-sm">Reset</button>
+      <a id="download-btn" class="hidden btn-primary font-semibold px-6 py-3 text-sm" download data-i18n="common.download">⬇ Download Result</a>
+      <button id="reset-btn-2" class="btn-secondary font-semibold px-6 py-3 text-sm" data-i18n="common.reset">Reset</button>
     </div>
 
     <div id="error-box" class="hidden mt-4 p-4 rounded-lg bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 text-sm" role="alert"></div>
@@ -107,6 +107,7 @@
 
 <script src="../assets/js/tools-index.js"></script>
 <script src="../assets/js/main.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/pdf-thumbs.js"></script>
 
 <script src="../assets/js/tools/unlock.js"></script>

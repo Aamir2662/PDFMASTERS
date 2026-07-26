@@ -62,16 +62,16 @@
         100% private — files never leave your device
       </span>
       <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
-        Every PDF tool you need, <span class="gradient-text">in one place.</span>
+        <span data-i18n="home.heroLine1">Every PDF tool you need,</span> <span class="gradient-text" data-i18n="home.heroLine2">in one place.</span>
       </h1>
-      <p class="mt-6 text-lg text-muted max-w-2xl mx-auto">
+      <p class="mt-6 text-lg text-muted max-w-2xl mx-auto" data-i18n="home.heroSub">
         Merge, split, compress, convert, protect and edit PDF files for free — no uploads, no signup, no watermarks. Everything runs locally in your browser.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
-        <a href="#all-tools" class="btn-primary font-semibold px-7 py-3.5 text-sm">Browse all tools</a>
-        <a href="tools/merge.html" class="btn-secondary font-semibold px-7 py-3.5 text-sm">Try Merge PDF →</a>
+        <a href="#all-tools" data-i18n="home.browseAll" class="btn-primary font-semibold px-7 py-3.5 text-sm">Browse all tools</a>
+        <a href="tools/merge.html" data-i18n="home.tryMerge" class="btn-secondary font-semibold px-7 py-3.5 text-sm">Try Merge PDF →</a>
       </div>
-      <p class="mt-4 text-xs text-muted">No credit card. No installation. Works offline once loaded.</p>
+      <p class="mt-4 text-xs text-muted" data-i18n="home.noCard">No credit card. No installation. Works offline once loaded.</p>
     </div>
 
     <!-- Homepage tool search -->
@@ -86,14 +86,14 @@
 
     <!-- Popular tools quick-links -->
     <div class="relative max-w-4xl mx-auto mt-10 animate-fade-up" style="animation-delay:.15s">
-      <p class="text-xs font-semibold text-muted uppercase tracking-wide mb-3">Popular tools</p>
+      <p class="text-xs font-semibold text-muted uppercase tracking-wide mb-3" data-i18n="home.popular">Popular tools</p>
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-        <a href="tools/merge.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🧩</span><span class="text-xs font-semibold">Merge PDF</span></a>
-        <a href="tools/split.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">✂️</span><span class="text-xs font-semibold">Split PDF</span></a>
-        <a href="tools/compress.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🗜️</span><span class="text-xs font-semibold">Compress PDF</span></a>
-        <a href="tools/protect.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🔒</span><span class="text-xs font-semibold">Protect PDF</span></a>
-        <a href="tools/jpg-to-pdf.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🖼️</span><span class="text-xs font-semibold">JPG to PDF</span></a>
-        <a href="tools/pdf-to-jpg.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">📸</span><span class="text-xs font-semibold">PDF to JPG</span></a>
+        <a href="tools/merge.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🧩</span><span class="text-xs font-semibold" data-i18n="tools.merge">Merge PDF</span></a>
+        <a href="tools/split.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">✂️</span><span class="text-xs font-semibold" data-i18n="tools.split">Split PDF</span></a>
+        <a href="tools/compress.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🗜️</span><span class="text-xs font-semibold" data-i18n="tools.compress">Compress PDF</span></a>
+        <a href="tools/protect.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🔒</span><span class="text-xs font-semibold" data-i18n="tools.protect">Protect PDF</span></a>
+        <a href="tools/jpg-to-pdf.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">🖼️</span><span class="text-xs font-semibold" data-i18n="tools.jpg-to-pdf">JPG to PDF</span></a>
+        <a href="tools/pdf-to-jpg.html" class="card p-4 text-center hover:-translate-y-1"><span class="text-xl block mb-1">📸</span><span class="text-xs font-semibold" data-i18n="tools.pdf-to-jpg">PDF to JPG</span></a>
       </div>
     </div>
   </section>
@@ -101,8 +101,8 @@
   <!-- ============ FEATURED / ALL TOOLS GRID ============ -->
   <section id="all-tools" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10 scroll-mt-24" aria-labelledby="tools-heading">
     <div class="text-center max-w-xl mx-auto mb-10">
-      <h2 id="tools-heading" class="text-3xl font-extrabold">20+ tools, zero uploads</h2>
-      <p class="text-muted mt-2">Pick a tool to get started — every one of them runs entirely on your device.</p>
+      <h2 id="tools-heading" class="text-3xl font-extrabold" data-i18n="home.toolsHeading">20+ tools, zero uploads</h2>
+      <p class="text-muted mt-2" data-i18n="home.toolsSub">Pick a tool to get started — every one of them runs entirely on your device.</p>
     </div>
     <div id="tools-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
   </section>
@@ -217,6 +217,7 @@
 
 <script src="assets/js/tools-index.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/i18n.js"></script>
 <script>
   // Render the full tool grid
   (function () {
@@ -228,7 +229,7 @@
       a.style.animationDelay = (i * 0.03) + 's';
       a.innerHTML = `
         <div class="w-11 h-11 rounded-xl tool-icon-wrap flex items-center justify-center text-white text-xl mb-4">${t.icon}</div>
-        <h3 class="font-semibold mb-1">${t.name}</h3>
+        <h3 class="font-semibold mb-1" data-i18n="tools.${t.id}">${t.name}</h3>
         <p class="text-sm text-muted">${t.desc}</p>
         <span class="inline-block mt-3 text-xs font-semibold text-indigo-500">${t.category}</span>
       `;

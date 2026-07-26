@@ -55,7 +55,7 @@
   <div class="flex items-start gap-4 mb-8 animate-fade-up">
     <div class="w-14 h-14 shrink-0 rounded-2xl tool-icon-wrap flex items-center justify-center text-white text-2xl shadow-md">🌐</div>
     <div>
-      <h1 class="text-2xl sm:text-3xl font-extrabold">HTML to PDF</h1>
+      <h1 class="text-2xl sm:text-3xl font-extrabold" data-i18n="tools.html-to-pdf">HTML to PDF</h1>
       <p class="text-muted mt-1 max-w-2xl">Paste HTML or plain text and convert it into a PDF file.</p>
     </div>
   </div>
@@ -74,7 +74,7 @@
     </div>
     <div class="flex flex-wrap items-center gap-3">
     <button id="process-btn" class="btn-primary font-semibold px-6 py-3 text-sm">Convert to PDF</button>
-      <a id="download-btn" class="hidden btn-primary font-semibold px-6 py-3 text-sm" download>⬇ Download Result</a>
+      <a id="download-btn" class="hidden btn-primary font-semibold px-6 py-3 text-sm" download data-i18n="common.download">⬇ Download Result</a>
       <button id="reset-btn-2" class="btn-secondary font-semibold px-6 py-3 text-sm">Clear</button>
     </div>
     <div id="error-box" class="hidden mt-4 p-4 rounded-lg bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 text-sm" role="alert"></div>
@@ -92,6 +92,7 @@
 
 <script src="../assets/js/tools-index.js"></script>
 <script src="../assets/js/main.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/pdf-thumbs.js"></script>
 <script src="../assets/js/tools/html-to-pdf.js"></script>
 </body>
