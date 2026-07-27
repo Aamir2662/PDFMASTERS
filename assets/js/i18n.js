@@ -28,8 +28,8 @@ window.PDFI18N = (function () {
 
   const T = {
     en: {
-      nav: { tools: 'Tools', pricing: 'Pricing', blog: 'Blog', about: 'About', contact: 'Contact', search: 'Search tools…', startFree: 'Start Free', allTools: 'All Tools' },
-      categories: { organize: 'Organize', optimize: 'Optimize', convertTo: 'Convert to PDF', convertFrom: 'Convert from PDF', edit: 'Edit', security: 'Security', view: 'View' },
+      nav: { tools: 'Tools', pricing: 'Pricing', blog: 'Blog', about: 'About', contact: 'Contact', search: 'Search tools…', startFree: 'Start Free', allTools: 'All Tools', viewAll: 'View all 39 tools →' },
+      categories: { organize: 'Organize', optimize: 'Optimize', convertTo: 'Convert to PDF', convertFrom: 'Convert from PDF', edit: 'Edit', security: 'Security', view: 'View', intelligence: 'PDF Intelligence' },
       common: {
         startOver: 'Start Over', reset: 'Reset', download: 'Download Result', dragDrop: 'Drag & drop', orBrowse: 'or click to browse from your device',
         privateTitle: 'Private by default', privateDesc: 'Everything is processed locally in your browser — nothing is uploaded to a server.',
@@ -37,12 +37,12 @@ window.PDFI18N = (function () {
         freeTitle: 'Free', freeDesc: 'No signup, no watermark, no artificial limits.'
       },
       footer: { tagline: 'Free, private, browser-based PDF tools. Your files never leave your device — everything runs locally.', popularTools: 'Popular Tools', company: 'Company', legal: 'Legal', aboutUs: 'About Us', contactUs: 'Contact', sitemap: 'Sitemap', privacyPolicy: 'Privacy Policy', termsOfService: 'Terms of Service', cookiePolicy: 'Cookie Policy', builtWith: 'Built with pdf-lib, PDF.js & Tailwind CSS. 100% client-side — no files ever uploaded to a server.' },
-      home: { heroLine1: 'Every PDF tool you need,', heroLine2: 'in one place.', heroSub: 'Merge, split, compress, convert, protect and edit PDF files for free — no uploads, no signup, no watermarks. Everything runs locally in your browser.', browseAll: 'Browse all tools', tryMerge: 'Try Merge PDF →', noCard: 'No credit card. No installation. Works offline once loaded.', popular: 'Popular tools', toolsHeading: '37 tools, zero uploads', toolsSub: 'Pick a tool to get started — every one of them runs entirely on your device.' },
+      home: { heroLine1: 'Every PDF tool you need,', heroLine2: 'in one place.', heroSub: 'Merge, split, compress, convert, protect and edit PDF files for free — no uploads, no signup, no watermarks. Everything runs locally in your browser.', browseAll: 'Browse all tools', tryMerge: 'Try Merge PDF →', noCard: 'No credit card. No installation. Works offline once loaded.', popular: 'Popular tools', toolsHeading: '39 tools, zero uploads', toolsSub: 'Pick a tool to get started — every one of them runs entirely on your device.' },
       langPicker: 'Language'
     },
     es: {
-      categories: { organize: 'Organizar', optimize: 'Optimizar', convertTo: 'Convertir a PDF', convertFrom: 'Convertir desde PDF', edit: 'Editar', security: 'Seguridad', view: 'Ver' },
-      nav: { tools: 'Herramientas', pricing: 'Precios', blog: 'Blog', about: 'Nosotros', contact: 'Contacto', search: 'Buscar herramientas…', startFree: 'Empezar gratis', allTools: 'Todas las herramientas' },
+      categories: { organize: 'Organizar', optimize: 'Optimizar', convertTo: 'Convertir a PDF', convertFrom: 'Convertir desde PDF', edit: 'Editar', security: 'Seguridad', view: 'Ver', intelligence: 'Inteligencia PDF' },
+      nav: { tools: 'Herramientas', pricing: 'Precios', blog: 'Blog', about: 'Nosotros', contact: 'Contacto', search: 'Buscar herramientas…', startFree: 'Empezar gratis', allTools: 'Todas las herramientas', viewAll: 'Ver las 39 herramientas →' },
       common: {
         startOver: 'Empezar de nuevo', reset: 'Restablecer', download: 'Descargar resultado', dragDrop: 'Arrastra y suelta', orBrowse: 'o haz clic para elegir desde tu dispositivo',
         privateTitle: 'Privado por defecto', privateDesc: 'Todo se procesa localmente en tu navegador — nada se sube a un servidor.',
@@ -50,12 +50,12 @@ window.PDFI18N = (function () {
         freeTitle: 'Gratis', freeDesc: 'Sin registro, sin marca de agua, sin límites artificiales.'
       },
       footer: { tagline: 'Herramientas PDF gratuitas, privadas y basadas en el navegador. Tus archivos nunca salen de tu dispositivo.', popularTools: 'Herramientas populares', company: 'Empresa', legal: 'Legal', aboutUs: 'Sobre nosotros', contactUs: 'Contacto', sitemap: 'Mapa del sitio', privacyPolicy: 'Política de privacidad', termsOfService: 'Términos de servicio', cookiePolicy: 'Política de cookies', builtWith: 'Creado con pdf-lib, PDF.js y Tailwind CSS. 100% del lado del cliente — ningún archivo se sube nunca a un servidor.' },
-      home: { heroLine1: 'Todas las herramientas PDF que necesitas,', heroLine2: 'en un solo lugar.', heroSub: 'Combina, divide, comprime, convierte, protege y edita archivos PDF gratis — sin subidas, sin registro, sin marcas de agua. Todo funciona localmente en tu navegador.', browseAll: 'Explorar todas las herramientas', tryMerge: 'Probar Combinar PDF →', noCard: 'Sin tarjeta de crédito. Sin instalación. Funciona sin conexión una vez cargado.', popular: 'Herramientas populares', toolsHeading: '37 herramientas, cero subidas', toolsSub: 'Elige una herramienta para empezar — todas funcionan completamente en tu dispositivo.' },
+      home: { heroLine1: 'Todas las herramientas PDF que necesitas,', heroLine2: 'en un solo lugar.', heroSub: 'Combina, divide, comprime, convierte, protege y edita archivos PDF gratis — sin subidas, sin registro, sin marcas de agua. Todo funciona localmente en tu navegador.', browseAll: 'Explorar todas las herramientas', tryMerge: 'Probar Combinar PDF →', noCard: 'Sin tarjeta de crédito. Sin instalación. Funciona sin conexión una vez cargado.', popular: 'Herramientas populares', toolsHeading: '39 herramientas, cero subidas', toolsSub: 'Elige una herramienta para empezar — todas funcionan completamente en tu dispositivo.' },
       langPicker: 'Idioma'
     },
     fr: {
-      categories: { organize: 'Organiser', optimize: 'Optimiser', convertTo: 'Convertir en PDF', convertFrom: 'Convertir depuis PDF', edit: 'Modifier', security: 'Sécurité', view: 'Afficher' },
-      nav: { tools: 'Outils', pricing: 'Tarifs', blog: 'Blog', about: 'À propos', contact: 'Contact', search: 'Rechercher des outils…', startFree: 'Commencer gratuitement', allTools: 'Tous les outils' },
+      categories: { organize: 'Organiser', optimize: 'Optimiser', convertTo: 'Convertir en PDF', convertFrom: 'Convertir depuis PDF', edit: 'Modifier', security: 'Sécurité', view: 'Afficher', intelligence: 'Intelligence PDF' },
+      nav: { tools: 'Outils', pricing: 'Tarifs', blog: 'Blog', about: 'À propos', contact: 'Contact', search: 'Rechercher des outils…', startFree: 'Commencer gratuitement', allTools: 'Tous les outils', viewAll: 'Voir les 39 outils →' },
       common: {
         startOver: 'Recommencer', reset: 'Réinitialiser', download: 'Télécharger le résultat', dragDrop: 'Glisser-déposer', orBrowse: 'ou cliquez pour parcourir votre appareil',
         privateTitle: 'Privé par défaut', privateDesc: 'Tout est traité localement dans votre navigateur — rien n\'est envoyé sur un serveur.',
@@ -63,12 +63,12 @@ window.PDFI18N = (function () {
         freeTitle: 'Gratuit', freeDesc: 'Sans inscription, sans filigrane, sans limites artificielles.'
       },
       footer: { tagline: 'Outils PDF gratuits, privés et basés sur le navigateur. Vos fichiers ne quittent jamais votre appareil.', popularTools: 'Outils populaires', company: 'Entreprise', legal: 'Mentions légales', aboutUs: 'À propos de nous', contactUs: 'Contact', sitemap: 'Plan du site', privacyPolicy: 'Politique de confidentialité', termsOfService: 'Conditions d\'utilisation', cookiePolicy: 'Politique de cookies', builtWith: 'Créé avec pdf-lib, PDF.js et Tailwind CSS. 100% côté client — aucun fichier n\'est jamais envoyé à un serveur.' },
-      home: { heroLine1: 'Tous les outils PDF dont vous avez besoin,', heroLine2: 'au même endroit.', heroSub: 'Fusionnez, divisez, compressez, convertissez, protégez et modifiez des fichiers PDF gratuitement — sans téléversement, sans inscription, sans filigrane. Tout fonctionne localement dans votre navigateur.', browseAll: 'Parcourir tous les outils', tryMerge: 'Essayer Fusionner PDF →', noCard: 'Sans carte bancaire. Sans installation. Fonctionne hors ligne une fois chargé.', popular: 'Outils populaires', toolsHeading: '37 outils, zéro téléversement', toolsSub: 'Choisissez un outil pour commencer — chacun fonctionne entièrement sur votre appareil.' },
+      home: { heroLine1: 'Tous les outils PDF dont vous avez besoin,', heroLine2: 'au même endroit.', heroSub: 'Fusionnez, divisez, compressez, convertissez, protégez et modifiez des fichiers PDF gratuitement — sans téléversement, sans inscription, sans filigrane. Tout fonctionne localement dans votre navigateur.', browseAll: 'Parcourir tous les outils', tryMerge: 'Essayer Fusionner PDF →', noCard: 'Sans carte bancaire. Sans installation. Fonctionne hors ligne une fois chargé.', popular: 'Outils populaires', toolsHeading: '39 outils, zéro téléversement', toolsSub: 'Choisissez un outil pour commencer — chacun fonctionne entièrement sur votre appareil.' },
       langPicker: 'Langue'
     },
     de: {
-      categories: { organize: 'Organisieren', optimize: 'Optimieren', convertTo: 'In PDF konvertieren', convertFrom: 'Von PDF konvertieren', edit: 'Bearbeiten', security: 'Sicherheit', view: 'Ansehen' },
-      nav: { tools: 'Werkzeuge', pricing: 'Preise', blog: 'Blog', about: 'Über uns', contact: 'Kontakt', search: 'Werkzeuge suchen…', startFree: 'Kostenlos starten', allTools: 'Alle Werkzeuge' },
+      categories: { organize: 'Organisieren', optimize: 'Optimieren', convertTo: 'In PDF konvertieren', convertFrom: 'Von PDF konvertieren', edit: 'Bearbeiten', security: 'Sicherheit', view: 'Ansehen', intelligence: 'PDF-Intelligenz' },
+      nav: { tools: 'Werkzeuge', pricing: 'Preise', blog: 'Blog', about: 'Über uns', contact: 'Kontakt', search: 'Werkzeuge suchen…', startFree: 'Kostenlos starten', allTools: 'Alle Werkzeuge', viewAll: 'Alle 39 Werkzeuge ansehen →' },
       common: {
         startOver: 'Von vorn beginnen', reset: 'Zurücksetzen', download: 'Ergebnis herunterladen', dragDrop: 'Ziehen & Ablegen', orBrowse: 'oder klicken, um von Ihrem Gerät auszuwählen',
         privateTitle: 'Standardmäßig privat', privateDesc: 'Alles wird lokal in Ihrem Browser verarbeitet — nichts wird auf einen Server hochgeladen.',
@@ -76,12 +76,12 @@ window.PDFI18N = (function () {
         freeTitle: 'Kostenlos', freeDesc: 'Keine Anmeldung, kein Wasserzeichen, keine künstlichen Grenzen.'
       },
       footer: { tagline: 'Kostenlose, private, browserbasierte PDF-Werkzeuge. Ihre Dateien verlassen nie Ihr Gerät.', popularTools: 'Beliebte Werkzeuge', company: 'Unternehmen', legal: 'Rechtliches', aboutUs: 'Über uns', contactUs: 'Kontakt', sitemap: 'Sitemap', privacyPolicy: 'Datenschutzrichtlinie', termsOfService: 'Nutzungsbedingungen', cookiePolicy: 'Cookie-Richtlinie', builtWith: 'Erstellt mit pdf-lib, PDF.js und Tailwind CSS. 100% clientseitig — es werden nie Dateien auf einen Server hochgeladen.' },
-      home: { heroLine1: 'Jedes PDF-Werkzeug, das Sie brauchen,', heroLine2: 'an einem Ort.', heroSub: 'Führen Sie PDF-Dateien kostenlos zusammen, teilen, komprimieren, konvertieren, schützen und bearbeiten Sie sie — kein Hochladen, keine Anmeldung, kein Wasserzeichen. Alles läuft lokal in Ihrem Browser.', browseAll: 'Alle Werkzeuge durchsuchen', tryMerge: 'PDF zusammenführen testen →', noCard: 'Keine Kreditkarte. Keine Installation. Funktioniert offline nach dem Laden.', popular: 'Beliebte Werkzeuge', toolsHeading: '37 Werkzeuge, keine Uploads', toolsSub: 'Wählen Sie ein Werkzeug, um zu beginnen — jedes läuft vollständig auf Ihrem Gerät.' },
+      home: { heroLine1: 'Jedes PDF-Werkzeug, das Sie brauchen,', heroLine2: 'an einem Ort.', heroSub: 'Führen Sie PDF-Dateien kostenlos zusammen, teilen, komprimieren, konvertieren, schützen und bearbeiten Sie sie — kein Hochladen, keine Anmeldung, kein Wasserzeichen. Alles läuft lokal in Ihrem Browser.', browseAll: 'Alle Werkzeuge durchsuchen', tryMerge: 'PDF zusammenführen testen →', noCard: 'Keine Kreditkarte. Keine Installation. Funktioniert offline nach dem Laden.', popular: 'Beliebte Werkzeuge', toolsHeading: '39 Werkzeuge, keine Uploads', toolsSub: 'Wählen Sie ein Werkzeug, um zu beginnen — jedes läuft vollständig auf Ihrem Gerät.' },
       langPicker: 'Sprache'
     },
     pt: {
-      categories: { organize: 'Organizar', optimize: 'Otimizar', convertTo: 'Converter para PDF', convertFrom: 'Converter de PDF', edit: 'Editar', security: 'Segurança', view: 'Visualizar' },
-      nav: { tools: 'Ferramentas', pricing: 'Preços', blog: 'Blog', about: 'Sobre', contact: 'Contato', search: 'Buscar ferramentas…', startFree: 'Começar grátis', allTools: 'Todas as ferramentas' },
+      categories: { organize: 'Organizar', optimize: 'Otimizar', convertTo: 'Converter para PDF', convertFrom: 'Converter de PDF', edit: 'Editar', security: 'Segurança', view: 'Visualizar', intelligence: 'Inteligência PDF' },
+      nav: { tools: 'Ferramentas', pricing: 'Preços', blog: 'Blog', about: 'Sobre', contact: 'Contato', search: 'Buscar ferramentas…', startFree: 'Começar grátis', allTools: 'Todas as ferramentas', viewAll: 'Ver todas as 39 ferramentas →' },
       common: {
         startOver: 'Começar de novo', reset: 'Redefinir', download: 'Baixar resultado', dragDrop: 'Arraste e solte', orBrowse: 'ou clique para escolher do seu dispositivo',
         privateTitle: 'Privado por padrão', privateDesc: 'Tudo é processado localmente no seu navegador — nada é enviado a um servidor.',
@@ -89,12 +89,12 @@ window.PDFI18N = (function () {
         freeTitle: 'Grátis', freeDesc: 'Sem cadastro, sem marca d\'água, sem limites artificiais.'
       },
       footer: { tagline: 'Ferramentas de PDF gratuitas, privadas e baseadas no navegador. Seus arquivos nunca saem do seu dispositivo.', popularTools: 'Ferramentas populares', company: 'Empresa', legal: 'Legal', aboutUs: 'Sobre nós', contactUs: 'Contato', sitemap: 'Mapa do site', privacyPolicy: 'Política de privacidade', termsOfService: 'Termos de serviço', cookiePolicy: 'Política de cookies', builtWith: 'Criado com pdf-lib, PDF.js e Tailwind CSS. 100% no lado do cliente — nenhum arquivo é enviado a um servidor.' },
-      home: { heroLine1: 'Todas as ferramentas de PDF que você precisa,', heroLine2: 'em um só lugar.', heroSub: 'Combine, divida, comprima, converta, proteja e edite arquivos PDF gratuitamente — sem envio, sem cadastro, sem marca d\'água. Tudo funciona localmente no seu navegador.', browseAll: 'Ver todas as ferramentas', tryMerge: 'Testar Combinar PDF →', noCard: 'Sem cartão de crédito. Sem instalação. Funciona offline depois de carregado.', popular: 'Ferramentas populares', toolsHeading: '37 ferramentas, zero envios', toolsSub: 'Escolha uma ferramenta para começar — cada uma roda inteiramente no seu dispositivo.' },
+      home: { heroLine1: 'Todas as ferramentas de PDF que você precisa,', heroLine2: 'em um só lugar.', heroSub: 'Combine, divida, comprima, converta, proteja e edite arquivos PDF gratuitamente — sem envio, sem cadastro, sem marca d\'água. Tudo funciona localmente no seu navegador.', browseAll: 'Ver todas as ferramentas', tryMerge: 'Testar Combinar PDF →', noCard: 'Sem cartão de crédito. Sem instalação. Funciona offline depois de carregado.', popular: 'Ferramentas populares', toolsHeading: '39 ferramentas, zero envios', toolsSub: 'Escolha uma ferramenta para começar — cada uma roda inteiramente no seu dispositivo.' },
       langPicker: 'Idioma'
     },
     ar: {
-      categories: { organize: 'تنظيم', optimize: 'تحسين', convertTo: 'التحويل إلى PDF', convertFrom: 'التحويل من PDF', edit: 'تعديل', security: 'الأمان', view: 'عرض' },
-      nav: { tools: 'الأدوات', pricing: 'الأسعار', blog: 'المدونة', about: 'من نحن', contact: 'اتصل بنا', search: 'ابحث عن أداة…', startFree: 'ابدأ مجانًا', allTools: 'كل الأدوات' },
+      categories: { organize: 'تنظيم', optimize: 'تحسين', convertTo: 'التحويل إلى PDF', convertFrom: 'التحويل من PDF', edit: 'تعديل', security: 'الأمان', view: 'عرض', intelligence: 'ذكاء PDF' },
+      nav: { tools: 'الأدوات', pricing: 'الأسعار', blog: 'المدونة', about: 'من نحن', contact: 'اتصل بنا', search: 'ابحث عن أداة…', startFree: 'ابدأ مجانًا', allTools: 'كل الأدوات', viewAll: 'عرض كل الأدوات (39) ←' },
       common: {
         startOver: 'البدء من جديد', reset: 'إعادة تعيين', download: 'تحميل النتيجة', dragDrop: 'اسحب وأفلت', orBrowse: 'أو انقر للاختيار من جهازك',
         privateTitle: 'خاص افتراضيًا', privateDesc: 'تتم معالجة كل شيء محليًا في متصفحك — لا يتم رفع أي شيء إلى خادم.',
@@ -102,12 +102,12 @@ window.PDFI18N = (function () {
         freeTitle: 'مجاني', freeDesc: 'بدون تسجيل، بدون علامة مائية، بدون حدود مصطنعة.'
       },
       footer: { tagline: 'أدوات PDF مجانية وخاصة تعمل من المتصفح. ملفاتك لا تغادر جهازك أبدًا.', popularTools: 'الأدوات الأكثر استخدامًا', company: 'الشركة', legal: 'قانوني', aboutUs: 'من نحن', contactUs: 'اتصل بنا', sitemap: 'خريطة الموقع', privacyPolicy: 'سياسة الخصوصية', termsOfService: 'شروط الخدمة', cookiePolicy: 'سياسة ملفات تعريف الارتباط', builtWith: 'بُني باستخدام pdf-lib وPDF.js وTailwind CSS. يعمل بالكامل من جهازك — لا تُرفع أي ملفات إلى خادم أبدًا.' },
-      home: { heroLine1: 'كل أدوات PDF التي تحتاجها،', heroLine2: 'في مكان واحد.', heroSub: 'ادمج، قسّم، اضغط، حوّل، احمِ وعدّل ملفات PDF مجانًا — بلا رفع، بلا تسجيل، بلا علامة مائية. كل شيء يعمل محليًا في متصفحك.', browseAll: 'تصفح كل الأدوات', tryMerge: 'جرّب دمج PDF ←', noCard: 'لا حاجة لبطاقة ائتمان. بلا تثبيت. يعمل دون اتصال بعد التحميل.', popular: 'الأدوات الأكثر استخدامًا', toolsHeading: '٣٧ أداة، صفر رفع ملفات', toolsSub: 'اختر أداة للبدء — كل واحدة تعمل بالكامل على جهازك.' },
+      home: { heroLine1: 'كل أدوات PDF التي تحتاجها،', heroLine2: 'في مكان واحد.', heroSub: 'ادمج، قسّم، اضغط، حوّل، احمِ وعدّل ملفات PDF مجانًا — بلا رفع، بلا تسجيل، بلا علامة مائية. كل شيء يعمل محليًا في متصفحك.', browseAll: 'تصفح كل الأدوات', tryMerge: 'جرّب دمج PDF ←', noCard: 'لا حاجة لبطاقة ائتمان. بلا تثبيت. يعمل دون اتصال بعد التحميل.', popular: 'الأدوات الأكثر استخدامًا', toolsHeading: '٣٩ أداة، صفر رفع ملفات', toolsSub: 'اختر أداة للبدء — كل واحدة تعمل بالكامل على جهازك.' },
       langPicker: 'اللغة'
     },
     hi: {
-      categories: { organize: 'व्यवस्थित करें', optimize: 'ऑप्टिमाइज़ करें', convertTo: 'PDF में बदलें', convertFrom: 'PDF से बदलें', edit: 'संपादित करें', security: 'सुरक्षा', view: 'देखें' },
-      nav: { tools: 'टूल्स', pricing: 'मूल्य', blog: 'ब्लॉग', about: 'हमारे बारे में', contact: 'संपर्क करें', search: 'टूल खोजें…', startFree: 'मुफ़्त शुरू करें', allTools: 'सभी टूल्स' },
+      categories: { organize: 'व्यवस्थित करें', optimize: 'ऑप्टिमाइज़ करें', convertTo: 'PDF में बदलें', convertFrom: 'PDF से बदलें', edit: 'संपादित करें', security: 'सुरक्षा', view: 'देखें', intelligence: 'PDF इंटेलिजेंस' },
+      nav: { tools: 'टूल्स', pricing: 'मूल्य', blog: 'ब्लॉग', about: 'हमारे बारे में', contact: 'संपर्क करें', search: 'टूल खोजें…', startFree: 'मुफ़्त शुरू करें', allTools: 'सभी टूल्स', viewAll: 'सभी 39 टूल्स देखें →' },
       common: {
         startOver: 'फिर से शुरू करें', reset: 'रीसेट करें', download: 'परिणाम डाउनलोड करें', dragDrop: 'खींचें और छोड़ें', orBrowse: 'या अपने डिवाइस से चुनने के लिए क्लिक करें',
         privateTitle: 'डिफ़ॉल्ट रूप से निजी', privateDesc: 'सब कुछ आपके ब्राउज़र में स्थानीय रूप से प्रोसेस होता है — कुछ भी सर्वर पर अपलोड नहीं होता।',
@@ -115,7 +115,7 @@ window.PDFI18N = (function () {
         freeTitle: 'मुफ़्त', freeDesc: 'कोई साइनअप नहीं, कोई वॉटरमार्क नहीं, कोई कृत्रिम सीमा नहीं।'
       },
       footer: { tagline: 'मुफ़्त, निजी, ब्राउज़र-आधारित PDF टूल्स। आपकी फ़ाइलें कभी भी आपके डिवाइस से बाहर नहीं जातीं।', popularTools: 'लोकप्रिय टूल्स', company: 'कंपनी', legal: 'कानूनी', aboutUs: 'हमारे बारे में', contactUs: 'संपर्क करें', sitemap: 'साइटमैप', privacyPolicy: 'गोपनीयता नीति', termsOfService: 'सेवा की शर्तें', cookiePolicy: 'कुकी नीति', builtWith: 'pdf-lib, PDF.js और Tailwind CSS से बना। 100% क्लाइंट-साइड — कोई भी फ़ाइल कभी सर्वर पर अपलोड नहीं होती।' },
-      home: { heroLine1: 'आपको चाहिए हर PDF टूल,', heroLine2: 'एक ही जगह पर।', heroSub: 'PDF फ़ाइलों को मुफ़्त में मर्ज, स्प्लिट, कंप्रेस, कन्वर्ट, सुरक्षित और संपादित करें — कोई अपलोड नहीं, कोई साइनअप नहीं, कोई वॉटरमार्क नहीं। सब कुछ आपके ब्राउज़र में स्थानीय रूप से चलता है।', browseAll: 'सभी टूल्स देखें', tryMerge: 'मर्ज PDF आज़माएं →', noCard: 'कोई क्रेडिट कार्ड नहीं। कोई इंस्टॉलेशन नहीं। लोड होने के बाद ऑफ़लाइन काम करता है।', popular: 'लोकप्रिय टूल्स', toolsHeading: '37 टूल्स, शून्य अपलोड', toolsSub: 'शुरू करने के लिए एक टूल चुनें — हर एक पूरी तरह आपके डिवाइस पर चलता है।' },
+      home: { heroLine1: 'आपको चाहिए हर PDF टूल,', heroLine2: 'एक ही जगह पर।', heroSub: 'PDF फ़ाइलों को मुफ़्त में मर्ज, स्प्लिट, कंप्रेस, कन्वर्ट, सुरक्षित और संपादित करें — कोई अपलोड नहीं, कोई साइनअप नहीं, कोई वॉटरमार्क नहीं। सब कुछ आपके ब्राउज़र में स्थानीय रूप से चलता है।', browseAll: 'सभी टूल्स देखें', tryMerge: 'मर्ज PDF आज़माएं →', noCard: 'कोई क्रेडिट कार्ड नहीं। कोई इंस्टॉलेशन नहीं। लोड होने के बाद ऑफ़लाइन काम करता है।', popular: 'लोकप्रिय टूल्स', toolsHeading: '39 टूल्स, शून्य अपलोड', toolsSub: 'शुरू करने के लिए एक टूल चुनें — हर एक पूरी तरह आपके डिवाइस पर चलता है।' },
       langPicker: 'भाषा'
     }
   };
@@ -159,7 +159,9 @@ window.PDFI18N = (function () {
     'pdf-forms': { en: 'PDF Forms', es: 'Formularios PDF', fr: 'Formulaires PDF', de: 'PDF-Formulare', pt: 'Formulários PDF', ar: 'نماذج PDF', hi: 'PDF फॉर्म' },
     sign: { en: 'Sign PDF', es: 'Firmar PDF', fr: 'Signer PDF', de: 'PDF signieren', pt: 'Assinar PDF', ar: 'توقيع PDF', hi: 'PDF हस्ताक्षर करें' },
     redact: { en: 'Redact PDF', es: 'Censurar PDF', fr: 'Caviarder PDF', de: 'PDF schwärzen', pt: 'Redigir PDF', ar: 'تشويه PDF', hi: 'PDF रिडैक्ट करें' },
-    compare: { en: 'Compare PDF', es: 'Comparar PDF', fr: 'Comparer PDF', de: 'PDF vergleichen', pt: 'Comparar PDF', ar: 'مقارنة PDF', hi: 'PDF तुलना करें' }
+    compare: { en: 'Compare PDF', es: 'Comparar PDF', fr: 'Comparer PDF', de: 'PDF vergleichen', pt: 'Comparar PDF', ar: 'مقارنة PDF', hi: 'PDF तुलना करें' },
+    'ai-summarizer': { en: 'AI Summarizer', es: 'Resumidor con IA', fr: 'Résumé par IA', de: 'KI-Zusammenfassung', pt: 'Resumidor com IA', ar: 'ملخّص الذكاء الاصطناعي', hi: 'AI सारांशक' },
+    translate: { en: 'Translate PDF', es: 'Traducir PDF', fr: 'Traduire PDF', de: 'PDF übersetzen', pt: 'Traduzir PDF', ar: 'ترجمة PDF', hi: 'PDF अनुवाद करें' }
   };
 
   function getStoredLang() {

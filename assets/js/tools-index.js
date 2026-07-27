@@ -43,5 +43,7 @@ window.PDF_TOOLS_INDEX = [
   { id: 'pdf-forms', name: 'PDF Forms', desc: 'Fill in fillable PDF form fields.', icon: '🧾', href: 'tools/pdf-forms.html', category: 'Edit' },
   { id: 'sign', name: 'Sign PDF', desc: 'Draw, type, or upload a signature onto a PDF.', icon: '✍️', href: 'tools/sign.html', category: 'Security' },
   { id: 'redact', name: 'Redact PDF', desc: 'Permanently black out sensitive content.', icon: '⬛', href: 'tools/redact.html', category: 'Security' },
-  { id: 'compare', name: 'Compare PDF', desc: 'See the text differences between two PDFs.', icon: '🔬', href: 'tools/compare.html', category: 'Security' }
+  { id: 'compare', name: 'Compare PDF', desc: 'See the text differences between two PDFs.', icon: '🔬', href: 'tools/compare.html', category: 'Security' },
+  { id: 'ai-summarizer', name: 'AI Summarizer', desc: 'Extract the key sentences of a PDF using in-browser summarization.', icon: '🧠', href: 'tools/ai-summarizer.html', category: 'Intelligence' },
+  { id: 'translate', name: 'Translate PDF', desc: 'Extract a PDF\'s text and open it in Google Translate.', icon: '🌍', href: 'tools/translate.html', category: 'Intelligence' }
 ];
