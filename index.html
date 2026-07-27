@@ -70,6 +70,14 @@
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
         <a href="#all-tools" data-i18n="home.browseAll" class="btn-primary font-semibold px-7 py-3.5 text-sm">Browse all tools</a>
         <a href="tools/merge.html" data-i18n="home.tryMerge" class="btn-secondary font-semibold px-7 py-3.5 text-sm">Try Merge PDF →</a>
+        <div class="relative">
+          <button id="home-all-tools-btn" aria-haspopup="true" aria-expanded="false"
+            class="btn-secondary font-semibold px-7 py-3.5 text-sm flex items-center gap-1.5">
+            <span data-i18n="nav.allTools">All Tools</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div id="home-all-tools-panel" class="hidden absolute left-1/2 -translate-x-1/2 mt-3 w-[46rem] max-w-[92vw] card glass p-6 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-1 text-left z-40 max-h-[70vh] overflow-y-auto"></div>
+        </div>
       </div>
       <p class="mt-4 text-xs text-muted" data-i18n="home.noCard">No credit card. No installation. Works offline once loaded.</p>
     </div>
@@ -101,7 +109,7 @@
   <!-- ============ FEATURED / ALL TOOLS GRID ============ -->
   <section id="all-tools" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10 scroll-mt-24" aria-labelledby="tools-heading">
     <div class="text-center max-w-xl mx-auto mb-10">
-      <h2 id="tools-heading" class="text-3xl font-extrabold" data-i18n="home.toolsHeading">20+ tools, zero uploads</h2>
+      <h2 id="tools-heading" class="text-3xl font-extrabold" data-i18n="home.toolsHeading">39 tools, zero uploads</h2>
       <p class="text-muted mt-2" data-i18n="home.toolsSub">Pick a tool to get started — every one of them runs entirely on your device.</p>
     </div>
     <div id="tools-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
@@ -235,6 +243,45 @@
       `;
       grid.appendChild(a);
     });
+  })();
+
+  // Homepage "All Tools" dropdown — every tool, grouped by category
+  (function () {
+    const btn = document.getElementById('home-all-tools-btn');
+    const panel = document.getElementById('home-all-tools-panel');
+    if (!btn || !panel || !window.PDF_TOOLS_INDEX) return;
+
+    const CATEGORY_ORDER = ['Organize', 'Optimize', 'Convert', 'Edit', 'Security', 'View', 'Intelligence'];
+    const grouped = {};
+    window.PDF_TOOLS_INDEX.forEach((t) => {
+      (grouped[t.category] = grouped[t.category] || []).push(t);
+    });
+
+    panel.innerHTML = CATEGORY_ORDER.filter(cat => grouped[cat]).map((cat) => `
+      <div>
+        <p class="text-xs font-semibold text-muted uppercase tracking-wide mb-2 px-2">${cat}</p>
+        ${grouped[cat].map(t => `
+          <a href="${t.href}" class="flex items-center gap-2.5 px-2 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5 text-sm">
+            <span>${t.icon}</span><span data-i18n="tools.${t.id}">${t.name}</span>
+          </a>
+        `).join('')}
+      </div>
+    `).join('');
+
+    // Newly injected nodes carry data-i18n — translate them to the current language.
+    if (window.PDFI18N) window.PDFI18N.apply(window.PDFI18N.getStoredLang());
+
+    function open() { panel.classList.remove('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+    function close() { panel.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); }
+
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      panel.classList.contains('hidden') ? open() : close();
+    });
+    document.addEventListener('click', (e) => {
+      if (!panel.contains(e.target) && e.target !== btn) close();
+    });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
   })();
 
   // Homepage search bar — live suggestions + Enter navigates to the best match

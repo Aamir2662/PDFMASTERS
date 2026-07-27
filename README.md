@@ -10,7 +10,7 @@ A free, private, production-ready PDF toolkit that runs **entirely in your brows
 
 ## ✨ Features
 
-- **37 PDF tools** across Organize, Optimize, Convert, Edit, Security, and View categories — see the full list below.
+- **39 PDF tools** across Organize, Optimize, Convert, Edit, Security, View, and Intelligence categories — see the full list below.
 - **100% client-side.** Every operation happens in your browser using [pdf-lib](https://pdf-lib.js.org/), [PDF.js](https://mozilla.github.io/pdf.js/), and a handful of other well-established open-source libraries — files are never uploaded anywhere.
 - **Real password protection.** Protect PDF implements the actual PDF Standard Security Handler (RC4-40, Revision 2) from scratch in JavaScript — verified to open correctly in third-party readers (Adobe Acrobat, qpdf, pikepdf, etc.), not a fake/simulated lock.
 - **Real in-browser OCR** (Tesseract.js) that produces a genuinely searchable PDF — an image layer plus an invisible, selectable text layer, the same technique commercial scanners use.
@@ -19,21 +19,25 @@ A free, private, production-ready PDF toolkit that runs **entirely in your brows
 - **Installable PWA** with offline support via a service worker.
 - **SEO-ready**: Open Graph tags, Twitter Cards, JSON-LD structured data, sitemap.xml, robots.txt.
 - **Full page set**: About, Contact (Formspree-connected), Pricing (with Pro checkout link), Blog (with real articles), Privacy Policy, Terms of Service, Cookie Policy, custom 404.
-- **7-language interface**: a floating 🌐 button (bottom-left, every page) switches the site's navigation, buttons, homepage, and all 37 tool titles between English, Spanish, French, German, Portuguese, Arabic (with full RTL layout), and Hindi — statically translated, no translation API, choice remembered across visits.
+- **7-language interface**: a floating 🌐 button (bottom-left, every page) switches the site's navigation, buttons, homepage, and all 39 tool titles between English, Spanish, French, German, Portuguese, Arabic (with full RTL layout), and Hindi — statically translated, no translation API, choice remembered across visits.
 
 ### The full tool list
 
-| Organize | Optimize | Convert to PDF | Convert from PDF | Edit | Security | View |
-|---|---|---|---|---|---|---|
-| Merge PDF | Compress PDF | JPG to PDF | PDF to JPG | Rotate PDF | Protect PDF | PDF Reader |
-| Split PDF | Repair PDF | PNG to PDF | PDF to Word | Add Watermark | Unlock PDF | Preview PDF |
-| Delete Pages | OCR PDF | Word to PDF | PDF to Excel | Page Numbers | Sign PDF | PDF Info Viewer |
-| Extract Pages | | Excel to PDF | PDF to PowerPoint | Crop PDF | Redact PDF | |
-| Rearrange Pages | | PowerPoint to PDF | PDF to PDF/A | Resize Pages | Compare PDF | |
-| Organize PDF | | HTML to PDF | PDF to Markdown | Edit PDF | | |
-| Scan to PDF | | | | PDF Forms | | |
+| Organize | Optimize | Convert to PDF | Convert from PDF | Edit | Security | View | Intelligence |
+|---|---|---|---|---|---|---|---|
+| Merge PDF | Compress PDF | JPG to PDF | PDF to JPG | Rotate PDF | Protect PDF | PDF Reader | AI Summarizer |
+| Split PDF | Repair PDF | PNG to PDF | PDF to Word | Add Watermark | Unlock PDF | Preview PDF | Translate PDF |
+| Delete Pages | OCR PDF | Word to PDF | PDF to Excel | Page Numbers | Sign PDF | PDF Info Viewer | |
+| Extract Pages | | Excel to PDF | PDF to PowerPoint | Crop PDF | Redact PDF | | |
+| Rearrange Pages | | PowerPoint to PDF | PDF to PDF/A | Resize Pages | Compare PDF | | |
+| Organize PDF | | HTML to PDF | PDF to Markdown | Edit PDF | | | |
+| Scan to PDF | | | | PDF Forms | | | |
 
-**Not included — and why:** iLovePDF's menu also lists an **AI Summarizer** and **Translate PDF**. Both fundamentally require either a paid third-party AI API (OpenAI, Google Translate API, DeepL, etc.) or a backend server to call one safely — neither fits a "no backend, no paid APIs" static site, and there's no way to fake either honestly. If you want these later, the only real path is adding a backend that holds an API key server-side; that's a genuinely different architecture from the rest of this project.
+**AI Summarizer and Translate PDF — how they actually work, honestly:**
+- **AI Summarizer** is a real, classic *extractive* summarization algorithm (word-frequency sentence scoring, in the TextRank/Luhn family) that runs entirely in the browser — it selects and reorders the most information-dense original sentences. It is deliberately **not** a generative AI/LLM call, since a real one of those needs a paid API or a backend to hold the key.
+- **Translate PDF** extracts the PDF's text locally, then opens **Google Translate's own free website** with that text pre-filled, in a new tab — the same as copying and pasting it there yourself, just automated. It is not in-page automatic translation, since that also requires a paid API.
+
+Both are genuinely useful, working tools — just built to fit an honest "no paid API, no backend" constraint rather than faking full AI capability.
 
 ---
 
