@@ -2,7 +2,7 @@
 
 A free, private, production-ready PDF toolkit that runs **entirely in your browser**. No backend, no file uploads, no paid APIs — just static HTML, CSS and JavaScript, deployable directly on GitHub Pages.
 
-**[Live Demo →](https://aamir2662.github.io/pdfmaster/)**
+**[Live Demo →](https://aamir2662.github.io/PDFMASTERS/)**
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
@@ -126,7 +126,7 @@ Any static file server works (`npx serve`, VS Code's "Live Server" extension, et
 3. In the repository, go to **Settings → Pages**.
 4. Under "Build and deployment", set **Source** to **Deploy from a branch**, choose the **main** branch and the **/ (root)** folder, then save.
 5. GitHub will publish your site at `https://<your-username>.github.io/<your-repo>/` within a minute or two.
-6. All canonical tags, Open Graph tags, `sitemap.xml`, and `robots.txt` are already configured for `https://aamir2662.github.io/pdfmaster/`. If you ever rename the repo or move it to a custom domain, search the project for that URL and replace it with the new one.
+6. All canonical tags, Open Graph tags, `sitemap.xml`, and `robots.txt` are already configured for `https://aamir2662.github.io/PDFMASTERS/`. If you ever rename the repo or move it to a custom domain, search the project for that URL and replace it with the new one.
 
 No build step, no environment variables, and no server configuration are required — it's a fully static site.
 

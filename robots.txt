@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aamir2662.github.io/pdfmaster/sitemap.xml
+Sitemap: https://aamir2662.github.io/PDFMASTERS/sitemap.xml

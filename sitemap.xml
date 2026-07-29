@@ -1,258 +1,309 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/pricing/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/pricing/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/about/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/about/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/contact/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/contact/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/blog/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/blog/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/privacy/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/privacy/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/terms/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/terms/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/cookies/</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/cookies/</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/blog/shrink-pdf-without-losing-quality.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/blog/shrink-pdf-without-losing-quality.html</loc>
+    <lastmod>2026-07-10</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/blog/merge-pdfs-on-any-device.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/blog/merge-pdfs-on-any-device.html</loc>
+    <lastmod>2026-06-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/blog/pdf-security-101.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/blog/pdf-security-101.html</loc>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/blog/flatten-crop-resize-explained.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/blog/flatten-crop-resize-explained.html</loc>
+    <lastmod>2026-05-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/merge.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/merge.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/split.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/split.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/compress.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/compress.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/rotate.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/rotate.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/delete-pages.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/delete-pages.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/extract-pages.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/extract-pages.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/rearrange.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/rearrange.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/watermark.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/watermark.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/page-numbers.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/page-numbers.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/protect.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/protect.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/unlock.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/unlock.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/jpg-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/jpg-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/png-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/png-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-to-jpg.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-to-jpg.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/reader.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/reader.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/info.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/info.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/crop.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/crop.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/resize.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/resize.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/organize.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/organize.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/preview.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/preview.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/scan-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/scan-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/repair.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/repair.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/ocr.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/ocr.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/word-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/word-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-to-word.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-to-word.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/excel-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/excel-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-to-excel.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-to-excel.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/ppt-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/ppt-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-to-ppt.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-to-ppt.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/html-to-pdf.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/html-to-pdf.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-to-pdfa.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-to-pdfa.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-to-markdown.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-to-markdown.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/edit.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/edit.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/pdf-forms.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/pdf-forms.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/sign.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/sign.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/redact.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/redact.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/compare.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/compare.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/ai-summarizer.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/ai-summarizer.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aamir2662.github.io/pdfmaster/tools/translate.html</loc>
+    <loc>https://aamir2662.github.io/PDFMASTERS/tools/translate.html</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
 </urlset>
