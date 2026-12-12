@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Word to PDF — Free Online Tool | PDFMaster Pro</title>
+<meta name="description" content="Convert a DOCX document into a PDF file. 100% free, private and browser-based — files never leave your device." />
+<meta name="theme-color" content="#6366f1" />
+<link rel="canonical" href="https://aamir2662.github.io/PDFMASTERS/tools/word-to-pdf.html" />
+<link rel="manifest" href="../manifest.json" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="../assets/icons/icon-192.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Word to PDF — PDFMaster Pro" />
+<meta property="og:description" content="Convert a DOCX document into a PDF file." />
+<meta property="og:image" content="../assets/images/og-cover.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Word to PDF — PDFMaster Pro" />
+<meta name="twitter:description" content="Convert a DOCX document into a PDF file." />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Word to PDF — PDFMaster Pro",
+  "applicationCategory": "Utility",
+  "operatingSystem": "Any (Web Browser)",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/css/style.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+</head>
+<body data-base="../" class="antialiased">
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+  <nav aria-label="Breadcrumb" class="text-sm text-muted mb-6">
+    <ol class="flex items-center gap-2 flex-wrap">
+      <li><a href="../index.html" class="hover:text-indigo-500">Home</a></li>
+      <li aria-hidden="true">/</li>
+      <li><a href="../index.html#all-tools" class="hover:text-indigo-500">Tools</a></li>
+      <li aria-hidden="true">/</li>
+      <li class="text-main font-medium" aria-current="page">Word to PDF</li>
+    </ol>
+  </nav>
+
+  <div class="flex items-start gap-4 mb-8 animate-fade-up">
+    <div class="w-14 h-14 shrink-0 rounded-2xl tool-icon-wrap flex items-center justify-center text-white text-2xl shadow-md">📄</div>
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold">Word to PDF</h1>
+      <p class="text-muted mt-1 max-w-2xl">Convert a DOCX document into a PDF file.</p>
+    </div>
+  </div>
+
+  <div id="upload-stage" class="card p-6 sm:p-10 animate-fade-up">
+    <div id="dropzone" tabindex="0" role="button" aria-label="Upload file" class="dropzone rounded-xl p-10 sm:p-14 text-center cursor-pointer">
+      <div class="w-14 h-14 mx-auto rounded-2xl tool-icon-wrap flex items-center justify-center text-white text-xl mb-4">📄</div>
+      <p class="font-semibold">Drag &amp; drop a .docx file here</p>
+      <p class="text-sm text-muted mt-1">or click to browse from your device</p>
+      <input id="file-input" type="file" class="hidden" accept=".docx"  />
+    </div>
+  </div>
+
+  <div id="workspace" class="hidden">
+    <div class="card p-5 mb-6 flex items-center justify-between gap-4 flex-wrap animate-fade-up">
+      <div id="file-info" class="text-sm text-muted"></div>
+      <button id="reset-btn" class="btn-secondary text-sm font-semibold px-4 py-2">Start Over</button>
+    </div>
+
+    <div id="tool-options" class="card p-6 mb-6 hidden"></div>
+
+    <div id="preview-area" class="mb-6"></div>
+
+    <div id="progress-wrap" class="hidden card p-5 mb-6">
+      <div class="flex justify-between text-sm mb-2"><span id="progress-label">Processing…</span><span id="progress-pct">0%</span></div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill" style="width:0%"></div></div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-3">
+    <button id="process-btn" class="btn-primary font-semibold px-6 py-3 text-sm">Convert to PDF</button>
+      <a id="download-btn" class="hidden btn-primary font-semibold px-6 py-3 text-sm" download>⬇ Download Result</a>
+      <button id="reset-btn-2" class="btn-secondary font-semibold px-6 py-3 text-sm">Reset</button>
+    </div>
+
+    <div id="error-box" class="hidden mt-4 p-4 rounded-lg bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 text-sm" role="alert"></div>
+  </div>
+
+  <section class="mt-16 grid sm:grid-cols-3 gap-6">
+    <div class="card p-5"><div class="text-xl mb-2">🔒</div><h3 class="font-semibold text-sm mb-1">Private by default</h3><p class="text-xs text-muted">Everything is processed locally in your browser — nothing is uploaded to a server.</p></div>
+    <div class="card p-5"><div class="text-xl mb-2">⚡</div><h3 class="font-semibold text-sm mb-1">Fast</h3><p class="text-xs text-muted">Results in seconds, even for larger documents.</p></div>
+    <div class="card p-5"><div class="text-xl mb-2">💸</div><h3 class="font-semibold text-sm mb-1">Free</h3><p class="text-xs text-muted">No signup, no watermark, no artificial limits.</p></div>
+  </section>
+
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../assets/js/tools-index.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/pdf-thumbs.js"></script>
+<script src="../assets/js/tools/word-to-pdf.js"></script>
+</body>
+</html>

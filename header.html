@@ -1,0 +1,73 @@
+<header id="main-nav" class="glass-nav sticky top-0 z-50 transition-shadow">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Primary">
+    <div class="flex items-center justify-between h-16 gap-4">
+      <!-- Logo -->
+      <a href="{{base}}index.html" class="flex items-center gap-2 shrink-0" aria-label="PDFMaster Pro home">
+        <span class="w-9 h-9 rounded-xl tool-icon-wrap flex items-center justify-center text-white font-bold shadow-md">P</span>
+        <span class="font-extrabold text-lg tracking-tight">PDFMaster <span class="gradient-text">Pro</span></span>
+      </a>
+
+      <!-- Desktop links -->
+      <div class="hidden lg:flex items-center gap-1 relative">
+        <div class="relative">
+          <button id="mega-menu-trigger" aria-expanded="false" aria-haspopup="true"
+            class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5 flex items-center gap-1">
+            Tools
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div id="mega-menu" class="mega-menu absolute left-1/2 -translate-x-1/2 mt-3 w-[46rem] max-w-[92vw] card glass p-6 grid grid-cols-3 gap-2 text-left" role="menu">
+            <a href="{{base}}tools/merge.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🧩</span><span><span class="block font-semibold text-sm">Merge PDF</span><span class="block text-xs text-muted">Combine files into one</span></span></a>
+            <a href="{{base}}tools/split.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">✂️</span><span><span class="block font-semibold text-sm">Split PDF</span><span class="block text-xs text-muted">Break apart by page range</span></span></a>
+            <a href="{{base}}tools/compress.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🗜️</span><span><span class="block font-semibold text-sm">Compress PDF</span><span class="block text-xs text-muted">Shrink file size</span></span></a>
+            <a href="{{base}}tools/rotate.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🔄</span><span><span class="block font-semibold text-sm">Rotate PDF</span><span class="block text-xs text-muted">Fix sideways pages</span></span></a>
+            <a href="{{base}}tools/delete-pages.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🗑️</span><span><span class="block font-semibold text-sm">Delete Pages</span><span class="block text-xs text-muted">Remove unwanted pages</span></span></a>
+            <a href="{{base}}tools/extract-pages.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">📤</span><span><span class="block font-semibold text-sm">Extract Pages</span><span class="block text-xs text-muted">Save select pages</span></span></a>
+            <a href="{{base}}tools/rearrange.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🔀</span><span><span class="block font-semibold text-sm">Rearrange Pages</span><span class="block text-xs text-muted">Drag &amp; drop reorder</span></span></a>
+            <a href="{{base}}tools/watermark.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">💧</span><span><span class="block font-semibold text-sm">Add Watermark</span><span class="block text-xs text-muted">Stamp text overlays</span></span></a>
+            <a href="{{base}}tools/page-numbers.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">#️⃣</span><span><span class="block font-semibold text-sm">Page Numbers</span><span class="block text-xs text-muted">Number every page</span></span></a>
+            <a href="{{base}}tools/protect.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🔒</span><span><span class="block font-semibold text-sm">Protect PDF</span><span class="block text-xs text-muted">Add a password</span></span></a>
+            <a href="{{base}}tools/unlock.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🔓</span><span><span class="block font-semibold text-sm">Unlock PDF</span><span class="block text-xs text-muted">Remove a known password</span></span></a>
+            <a href="{{base}}tools/jpg-to-pdf.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🖼️</span><span><span class="block font-semibold text-sm">JPG to PDF</span><span class="block text-xs text-muted">Images into a PDF</span></span></a>
+            <a href="{{base}}tools/pdf-to-jpg.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">📸</span><span><span class="block font-semibold text-sm">PDF to JPG</span><span class="block text-xs text-muted">Export pages as images</span></span></a>
+            <a href="{{base}}tools/crop.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">📐</span><span><span class="block font-semibold text-sm">Crop PDF</span><span class="block text-xs text-muted">Trim page margins</span></span></a>
+            <a href="{{base}}tools/organize.html" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5" role="menuitem"><span class="text-xl">🗂️</span><span><span class="block font-semibold text-sm">Organize PDF</span><span class="block text-xs text-muted">Reorder, rotate, delete</span></span></a>
+            <a href="{{base}}index.html#all-tools" class="flex gap-3 p-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 col-span-3 justify-center font-semibold text-sm text-indigo-500" data-i18n="nav.viewAll" role="menuitem">View all 43 tools →</a>
+          </div>
+        </div>
+        <a data-nav-link href="{{base}}pricing/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.pricing">Pricing</a>
+        <a data-nav-link href="{{base}}blog/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.blog">Blog</a>
+        <a data-nav-link href="{{base}}about/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.about">About</a>
+        <a data-nav-link href="{{base}}contact/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <!-- Search + Theme + CTA -->
+      <div class="flex items-center gap-2">
+        <div class="relative hidden md:block">
+          <input id="site-search-input" type="search" placeholder="Search tools…" aria-label="Search tools"
+            class="w-44 lg:w-56 text-sm rounded-lg border border-transparent bg-black/5 dark:bg-white/5 focus:bg-white dark:focus:bg-slate-800 px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-400 transition" />
+          <div id="site-search-results" class="hidden absolute right-0 mt-2 w-72 card glass p-2 max-h-80 overflow-y-auto z-50"></div>
+        </div>
+        <button data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode"
+          class="w-10 h-10 rounded-lg hover:bg-black/5 dark:hover:bg-white/5 flex items-center justify-center">
+          <svg class="block dark:hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="hidden dark:block" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z"/></svg>
+        </button>
+        <a href="{{base}}tools/merge.html" class="hidden sm:inline-flex btn-primary text-sm font-semibold px-4 py-2" data-i18n="nav.startFree">Start Free</a>
+        <button id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu-panel" class="lg:hidden w-10 h-10 rounded-lg hover:bg-black/5 dark:hover:bg-white/5 flex items-center justify-center" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile panel -->
+    <div id="mobile-menu-panel" class="hidden lg:hidden pb-4">
+      <div class="flex flex-col gap-1 pt-2 border-t border-black/5 dark:border-white/10">
+        <a href="{{base}}index.html#all-tools" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5">All Tools</a>
+        <a href="{{base}}pricing/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.pricing">Pricing</a>
+        <a href="{{base}}blog/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.blog">Blog</a>
+        <a href="{{base}}about/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.about">About</a>
+        <a href="{{base}}contact/index.html" class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+</header>
